@@ -27,7 +27,17 @@ The main objectives of this project are:
 
 8. Generate Data-Driven Insights - Discover hidden patterns and relationships between student characteristics and placement results.
 
-# Tools and Technologies 
+# Dataset
+Source: https://www.kaggle.com/datasets/mobeenfatimah/student-career-success-prediction-dataset
+
+Key Attributes :
+- Demographics & Academics - Student, Age, Gender, University Year, Major, Attendance Percentage, Study_Hours_Per_Week, CGPA, and Academic Performance.
+-	Technical & Practical Experience - Programming Skill, Projects Completed, Certifications, Hackathons, Internships, and GitHub Profile. 
+-	Soft Skills & Profile Readiness - Leadership Experience, LinkedIn Profile, Resume Score, Communication Skills, Teamwork, Problem-solving and English Proficiency.
+-	Evaluation Scores - Interview Score and Employability Score.
+-	Placement & Compensation Outcomes - Placement Status, Company Tier, Career Field, Placement Mode, and Starting_Salary_USD.
+
+  # Tools and Technologies 
 - IBM SPSS Modeler – for Data Modeling and Visualization
 - CHAID Algorithm – for Decision Tree-based Classification
 - MS Excel / CSV – for Data Preprocessing
