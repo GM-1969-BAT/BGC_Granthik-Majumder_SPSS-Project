@@ -1,17 +1,29 @@
-# Restaurant Food Waste Prediction using IBM SPSS Modeler
+# Student Placement Probability Prediction using IBM SPSS MODELER
 # 1. Overview
-Food waste is one of the major challenges faced by restaurants. Every day, restaurants prepare different food items based on estimated customer demand. However, fluctuations in customer visits, changing food preferences, weather conditions, weekends, and special occasions can lead to excess food preparation and wastage. The Restaurant Food Waste Prediction project uses predictive analytics and IBM SPSS Modeler to analyse historical restaurant data and identify patterns that contribute to food wastage. By using variables such as customer footfall, food orders, menu items, day of the week, weather conditions, and leftover quantities, the system aims to predict potential food waste. This project will help restaurant managers make better food preparation decisions, reduce unnecessary expenses, improve inventory management, and promote sustainable business practices.
+Student Placement Probability Prediction is a predictive analytics project that uses student academic records, technical skills, communication abilities, internships, certifications, and other relevant factors to estimate the probability of a student getting placed in a company.
+The project uses historical student data to identify patterns and relationships between different factors that influence campus placements. By applying machine learning techniques through IBM SPSS Modeler, the system can analyse student profiles and predict their placement chances.
+This project helps students understand their strengths and weaknesses while allowing educational institutions to identify students who may need additional training and career guidance.
 # 2. Problem Statement
-Restaurants often struggle to estimate the exact quantity of food required each day. Preparing more food than necessary results in food wastage, increased operational costs, and inefficient use of resources. Similarly, preparing insufficient quantities can lead to stock shortages and customer dissatisfaction.
-The major problem is the lack of an effective system to predict daily food demand and identify the factors responsible for food wastage. Traditional methods of estimating food requirements may not always consider changing customer behaviour and other influencing factors. Therefore, this project aims to develop a predictive model using IBM SPSS Modeler that analyses historical restaurant data to estimate potential food waste. The model will help identify wastage patterns, predict leftover food quantities, and support restaurants in making data-driven decisions to minimise food waste and improve operational efficiency.
+Getting placed in a reputed company is one of the major goals of students after completing their education. However, not every student gets equal placement opportunities. Factors such as academic performance, technical knowledge, communication skills, internships, certifications, and interview performance can influence placement outcomes.
+Many educational institutions face difficulties in identifying students who are more likely to get placed and those who require additional support. Without proper data analysis, it becomes challenging to understand the major factors affecting student placements.
+Therefore, this project aims to develop a predictive model using IBM SPSS Modeler that analyses student-related data and estimates their probability of getting placed. The model will help identify important placement factors and provide useful insights to students and institutions for improving placement preparation and employment opportunities.
 # 3. Objectives
-The Objectives of this Analysis is to :- 
- - Predict Food Waste: Estimate the quantity of food likely to be wasted in a restaurant.
- -  Analyse Customer Demand: Identify patterns in customer visits and food ordering behaviour.
- -	Identify Key Factors: Determine how weather, weekends, special occasions, and customer footfall influence food wastage.
- -	Improve Food Preparation: Help restaurants prepare appropriate quantities of food based on predicted demand.
- -	Reduce Operational Costs: Minimise financial losses caused by excess food preparation and wastage.
- -	Improve Inventory Management: Support better planning and utilisation of food ingredients and resources.
- -	Promote Sustainability: Reduce food wastage and encourage environmentally responsible restaurant operations.
- -	Apply Predictive Analytics: Use IBM SPSS Modeler to build, train, and evaluate a predictive model using historical restaurant data.
+
+The main objectives of this project are:
+
+1. Predict Placement Probability - Estimate the chances of students getting placed based on their academic and personal performance-related data.
+
+2. Identify Important Factors - Determine which factors, such as CGPA, communication skills, internships, and technical skills, influence placement outcomes.
+
+3. Analyze Student Performance - Examine students' academic records and skill levels to understand their placement readiness.
+
+4. Identify At-Risk Students - Identify students who have a lower probability of getting placed and may require additional guidance.
+
+5. Improve Placement Preparation - Help students understand which skills and areas they need to improve to increase their placement chances.
+
+6. Support College Placement Cells - Provide useful insights to colleges for planning training programmes, workshops, and placement activities.
+
+7. Apply Predictive Analytics - Use IBM SPSS Modeler and machine learning techniques to develop and evaluate a predictive model.
+
+8. Generate Data-Driven Insights - Discover hidden patterns and relationships between student characteristics and placement results.
 
