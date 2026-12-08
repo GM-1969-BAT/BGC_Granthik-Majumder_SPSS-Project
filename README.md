@@ -27,3 +27,14 @@ The main objectives of this project are:
 
 8. Generate Data-Driven Insights - Discover hidden patterns and relationships between student characteristics and placement results.
 
+# Tools and Technologies 
+- IBM SPSS Modeler – for Data Modeling and Visualization
+- CHAID Algorithm – for Decision Tree-based Classification
+- MS Excel / CSV – for Data Preprocessing
+# Methodology 
+- Data Import - Loaded dataset into IBM SPSS Modeler and verified column integrity.
+- Data Preparation - Cleaned and standardized data, handled missing values.
+- Variable Assignment - Defined Placement Status as the target variable and assigned predictor roles.
+- Model Configuration - Set CHAID parameters including significance level and maximum tree depth.
+- Model Execution - Trained the CHAID model and generated decision tree outputs.
+- Result Interpretation - Analyzed node splits and extracted Placement Status-related business rules.
