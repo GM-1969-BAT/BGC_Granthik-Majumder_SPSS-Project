@@ -48,3 +48,14 @@ Key Attributes :
 - Model Configuration - Set CHAID parameters including significance level and maximum tree depth.
 - Model Execution - Trained the CHAID model and generated decision tree outputs.
 - Result Interpretation - Analyzed node splits and extracted Placement Status-related business rules.
+# Conclusion 
+The CHAID decision tree effectively identifies students with higher Placement Status and Rate. By applying this model, colleges an actively start employability training early, align courses with real industry needs, and build active partnerships with recruiters and alumni.
+
+<img width="1917" height="1140" alt="Screenshot 2026-12-13 154607" src="https://github.com/user-attachments/assets/5b2e26ab-55e2-4239-8d9b-cca5dc1d5102" />
+
+## Author 
+**Granthik Majumder**
+
+*Bhawanipur Global Campus*
+
+*Supervisor: Mr. Robin Tyagi* 
